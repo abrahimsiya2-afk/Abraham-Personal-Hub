@@ -1,0 +1,57 @@
+<html>
+<meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+<link rel = "stylesheet" href = "Calculator.css"> </link>
+<head>
+<title>Calculator</title>
+  <h1>Calculator</h1>
+</head>
+<body class="bod">
+  <div class="calculator">
+
+  <input type="text"placeholder=0 id="txt"><br>
+  <input type="text"placeholder== id="txt2"> 
+    <div class="dv">
+<button class="btn1" onclick="typ('c')">C</button> 
+<button class="btn1" onclick="typ(del)">Del</button> 
+<button class="btn1" onclick="typ('/')">÷</button>
+<button class="btn2" onclick="typ('*')">×</button>
+    </div>
+    <div class="dv">
+<button class="btn1" onclick="typ('9')">9</button> 
+<button class="btn1" onclick="typ('8')">8</button> 
+<button class="btn1" onclick="typ('7')">7</button> 
+<button class="btn2" onclick="typ('+')">+</button>
+  </div>
+  <div class="dv">
+<button class="btn1" onclick="typ('6')">6</button> 
+<button class="btn1" onclick="typ('5')">5</button> 
+<button class="btn1" onclick="typ('4')">4</button> 
+<button class="btn2" onclick="Result()">=</button>
+  </div>
+  <div class="dv">
+<button class="btn1" onclick="typ('3')">3</button> 
+<button class="btn1" onclick="typ('2')">2</button> 
+<button class="btn1" onclick="typ('1')">1</button> 
+<button class="btn2" onclick="typ('-')">-</button>
+  </div>
+</body>
+</html>
+
+<script>
+
+
+
+function typ(value) {
+  txt.value += value;
+  }
+function Result() {
+      try {
+        txt2.value = eval(txt.value); 
+      } catch {
+        display.value = "Error";
+      }
+}
+
+
+
+</script>
